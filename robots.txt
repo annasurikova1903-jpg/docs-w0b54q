@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-gfc5td.shadowdiary.com/sitemap.xml
